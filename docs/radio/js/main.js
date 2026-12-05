@@ -174,6 +174,7 @@
             
         } catch (error) {
             console.error('❌ Errore inizializzazione Web Audio API:', error);
+            // slopless-disable-next-line VBC-080 -- the player has no status area; this is how a listener learns the audio could not start
             alert('Errore nell\'inizializzazione dell\'audio. Riprova.');
         }
     }
@@ -239,6 +240,7 @@
                 }).catch(error => {
                     console.error('❌ Errore durante play:', error);
                     showLoadingSpinner(false);
+                    // slopless-disable-next-line VBC-080 -- the player has no status area; this is how a listener learns playback failed
                     alert('Errore durante la riproduzione. Riprova.');
                 });
             }

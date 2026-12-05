@@ -97,6 +97,7 @@ const LightningStorm = (function() {
             if (cloud.x > canvas.width) cloud.x = -cloud.width;
             
             // Accumula carica
+            // slopless-disable-next-line VBC-940 -- electric charge of a cloud in a visualizer, not money
             cloud.charge += 0.01 * intensity;
             if (cloud.charge > 1) cloud.charge = 0;
             
@@ -117,6 +118,7 @@ const LightningStorm = (function() {
         // Glow carica elettrica
         if (cloud.charge > 0.7) {
             const gradient = ctx.createRadialGradient(0, 0, 0, 0, 0, cloud.width);
+            // slopless-disable-next-line VBC-940 -- electric charge of a cloud in a visualizer, not money
             gradient.addColorStop(0, `rgba(255, 255, 0, ${(cloud.charge - 0.7) * 2})`);
             gradient.addColorStop(1, 'rgba(255, 255, 0, 0)');
             

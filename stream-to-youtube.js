@@ -17,7 +17,7 @@ try {
 class YouTubeStreamer {
   constructor(options = {}) {
     this.streamKey = options.streamKey;
-    this.pageUrl = options.pageUrl || 'http://listen.free-tekno.com';
+    this.pageUrl = options.pageUrl || 'https://listen.free-tekno.com';
     this.youtubeUrl = 'rtmps://a.rtmp.youtube.com/live2';
     this.resolution = options.resolution || '1280x720';
     this.bitrate = options.bitrate || '2000k';
@@ -283,7 +283,7 @@ REQUIRED:
   -k, --stream-key KEY    YouTube Stream Key (from studio.youtube.com)
 
 OPTIONS:
-  -u, --url URL           Page URL (default: http://listen.free-tekno.com)
+  -u, --url URL           Page URL (default: https://listen.free-tekno.com)
   -r, --resolution RES    Resolution (default: 1280x720)
   -b, --bitrate BITS      Bitrate (default: 2000k)
   --dry-run               Check setup without streaming
@@ -315,7 +315,7 @@ SECURITY:
 }
 
 let streamKey = null;
-let pageUrl = 'http://listen.free-tekno.com';
+let pageUrl = 'https://listen.free-tekno.com';
 let resolution = '1280x720';
 let bitrate = '2000k';
 let dryRun = false;
