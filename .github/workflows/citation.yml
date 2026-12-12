@@ -1,0 +1,19 @@
+name: Citation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  citation:
+    name: CITATION.cff names the current release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: node scripts/sync-citation.mjs --check
+      - run: node --test scripts/sync-citation.test.mjs
