@@ -5,6 +5,7 @@
   "main": "stream-to-youtube.js",
   "bin": "stream-to-youtube.js",
   "scripts": {
+    "version": "node scripts/sync-citation.mjs && git add CITATION.cff",
     "start": "node stream-to-youtube.js",
     "test": "node stream-to-youtube.js --dry-run"
   },
